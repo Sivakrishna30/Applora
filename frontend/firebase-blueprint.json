@@ -1,0 +1,92 @@
+{
+  "entities": {
+    "UserProfile": {
+      "collectionName": "users",
+      "fields": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "isLoggedIn": { "type": "boolean" },
+        "memberSince": { "type": "string" },
+        "createdAt": { "type": "string" }
+      }
+    },
+    "HomeProperty": {
+      "collectionName": "homes",
+      "fields": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "name": { "type": "string" },
+        "address": { "type": "string" },
+        "type": { "type": "string" },
+        "rooms": { "type": "array" },
+        "isPrimary": { "type": "boolean" }
+      }
+    },
+    "Appliance": {
+      "collectionName": "appliances",
+      "fields": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "name": { "type": "string" },
+        "brand": { "type": "string" },
+        "modelNumber": { "type": "string" },
+        "serialNumber": { "type": "string" },
+        "category": { "type": "string" },
+        "room": { "type": "string" },
+        "purchaseDate": { "type": "string" },
+        "purchasePrice": { "type": "number" },
+        "retailer": { "type": "string" },
+        "warrantyTermMonths": { "type": "number" },
+        "warrantyExpiryDate": { "type": "string" },
+        "extendedWarrantyActive": { "type": "boolean" },
+        "extendedWarrantyExpiryDate": { "type": "string" },
+        "qrCodeData": { "type": "string" },
+        "transferToken": { "type": "string" },
+        "status": { "type": "string" },
+        "documents": { "type": "array" },
+        "serviceRecords": { "type": "array" },
+        "notes": { "type": "string" },
+        "isResaleListed": { "type": "boolean" },
+        "resalePrice": { "type": "number" }
+      }
+    },
+    "Complaint": {
+      "collectionName": "complaints",
+      "fields": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "applianceId": { "type": "string" },
+        "applianceName": { "type": "string" },
+        "issueTitle": { "type": "string" },
+        "description": { "type": "string" },
+        "status": { "type": "string" },
+        "dateCreated": { "type": "string" },
+        "ticketNumber": { "type": "string" },
+        "assignedTechnician": { "type": "string" },
+        "scheduledVisitDate": { "type": "string" },
+        "aiDiagnosis": { "type": "string" },
+        "aiDiySteps": { "type": "array" }
+      }
+    },
+    "MarketplaceListing": {
+      "collectionName": "marketplace",
+      "fields": {
+        "id": { "type": "string" },
+        "applianceId": { "type": "string" },
+        "sellerId": { "type": "string" },
+        "title": { "type": "string" },
+        "brand": { "type": "string" },
+        "modelNumber": { "type": "string" },
+        "price": { "type": "number" },
+        "condition": { "type": "string" },
+        "location": { "type": "string" },
+        "verifiedAsset": { "type": "boolean" },
+        "dateListed": { "type": "string" },
+        "warrantyRemainingMonths": { "type": "number" },
+        "images": { "type": "array" },
+        "description": { "type": "string" }
+      }
+    }
+  }
+}
